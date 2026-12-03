@@ -88,5 +88,5 @@
 ## Состояние
 - Выполняется модуль 0: репозиторий и настройка ИИ-помощника.
 - Работает: корневой проект Gradle, `gradle/libs.versions.toml`, `CLAUDE.md`, `CONTEXT.md`, `README.md`, `.env.example`, запрет чтения `.env` в `.claude/settings.json`.
-- Не завершено: три опыта, протокол в `docs/ai/experiments.md` пуст.
+- Три опыта проведены: протокол в `docs/ai/experiments.md`, отчёт в `docs/ai/report.md`.
 - Сервисов нет. Подпроектов в `settings.gradle.kts` нет.
