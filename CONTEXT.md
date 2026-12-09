@@ -87,6 +87,7 @@
 
 ## Состояние
 - Выполняется модуль 0: репозиторий и настройка ИИ-помощника.
-- Работает: корневой проект Gradle, `gradle/libs.versions.toml`, `CLAUDE.md`, `CONTEXT.md`, `README.md`, `.env.example`, запрет чтения `.env` в `.claude/settings.json`.
-- Три опыта проведены: протокол в `docs/ai/experiments.md`, отчёт в `docs/ai/report.md`.
+- Работает: корневой проект Gradle с плагином `base` (`./gradlew build` запускает `assemble` и `check`), `gradle/libs.versions.toml`, `AGENTS.md` (правила), `CLAUDE.md` (ссылка `@AGENTS.md`), `CONTEXT.md`, `README.md`, `.env.example`.
+- Защита `.env`: песочница и запрет чтения в `.claude/settings.json`, запрет `Read` для инструмента чтения.
+- Три опыта проведены, опыты 1 и 2 повторены: протокол в `docs/ai/experiments.md`, отчёт в `docs/ai/report.md`, ветки `experiment/*`.
 - Сервисов нет. Подпроектов в `settings.gradle.kts` нет.
