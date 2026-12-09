@@ -89,4 +89,5 @@
 - Выполняется модуль 0: репозиторий и настройка ИИ-помощника.
 - Работает: корневой проект Gradle, `gradle/libs.versions.toml`, `CLAUDE.md`, `CONTEXT.md`, `README.md`, `.env.example`, запрет чтения `.env` в `.claude/settings.json`.
 - Три опыта проведены: протокол в `docs/ai/experiments.md`, отчёт в `docs/ai/report.md`.
-- Сервисов нет. Подпроектов в `settings.gradle.kts` нет.
+- Сервисов нет. Единственный подпроект в `settings.gradle.kts` это `sandbox`.
+- `sandbox`: учебная песочница, не входит в восемь сервисов. Порт 8080, метод `GET /api/v1/ping` возвращает `{"status":"ok"}`. Это исключение из правила 1, принятое по решению пользователя: ответ без OpenAPI, тело собирается через `Map`.
